@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Men Fashion Hub</title>
+    <link rel="stylesheet" href="html.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">MEN<span>HUB.</span></h2>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Shop</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <button id="searchToggle">Search</button>
+            <button id="cartBtn">Cart (<span id="cartCount">0</span>)</button>
+        </div>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p>NEW COLLECTION 2026</p>
+        <h1>Upgrade Your<br>Style With Us.</h1>
+        <p>Discover the latest trends in men's fashion.</p>
+        <a href="#products" class="shop-btn">SHOP NOW</a>
+    </div>
+</section>
+
+<section class="products-section" id="products">
+
+    <div class="section-heading">
+        <p>OUR COLLECTION</p>
+        <h2>Trending Products</h2>
+    </div>
+
+    <div class="toolbar">
+        <input type="text" id="searchInput"
+               placeholder="Search products...">
+
+        <div class="filters">
+            <button class="filter active" data-category="All">All</button>
+            <button class="filter" data-category="T-Shirts">T-Shirts</button>
+            <button class="filter" data-category="Shirts">Shirts</button>
+            <button class="filter" data-category="Jeans">Jeans</button>
+            <button class="filter" data-category="Shoes">Shoes</button>
+        </div>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+
+</section>
+
+<section class="about" id="about">
+    <h2>Style That Defines You.</h2>
+    <p>Men Fashion Hub brings you modern styles,
+       premium quality and affordable fashion.</p>
+</section>
+
+<footer id="contact">
+    <h2>MENHUB.</h2>
+    <p>© 2026 Men Fashion Hub. All Rights Reserved.</p>
+</footer>
+
+<div class="cart-panel" id="cartPanel">
+    <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button id="closeCart">✕</button>
+    </div>
+
+    <div id="cartItems"></div>
+
+    <h3>Total: ₹<span id="cartTotal">0</span></h3>
+    <button class="checkout-btn" id="checkoutBtn">Checkout</button>
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
